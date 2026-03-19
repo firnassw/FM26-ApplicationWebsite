@@ -1,0 +1,213 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #14001f, #2b0a4a);
+    color: white;
+    min-height: 100vh;
+}
+
+.custom-navbar {
+    background: rgba(20, 0, 31, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+}
+
+.nav-logo {
+    width: 135px;
+    transition: transform 0.3s ease;
+}
+
+.nav-logo:hover {
+    transform: scale(1.1);
+}
+
+.nav-custom {
+    color: #ddd !important;
+    margin-right: 20px;
+    transition: 0.3s;
+}
+
+.nav-custom:hover {
+    color: #00e676 !important;
+}
+
+.btn-apply {
+    background: linear-gradient(to right, #00c853, #00e676);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-apply:hover {
+    transform: scale(1.05);
+    color: white;
+}
+
+/* --- Hero Section --- */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+                url('../assets/stadium.jpg') center center / cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: clamp(40px, 8vw, 70px); /* Responsif */
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-shadow: 0 0 25px rgba(0, 230, 118, 0.4);
+}
+
+.hero-subtitle {
+    font-size: 24px;
+    color: #00e676;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.hero-divider {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #00c853, #00e676);
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+.server-time {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+.card-section {
+    padding: 80px 0;
+    margin-top: -60px;
+}
+
+.custom-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: all 0.35s ease;
+    overflow: hidden;
+    color: #333; 
+    height: 100%;
+    border: 1px solid transparent;
+}
+
+.custom-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    border: 1px solid #00e676;
+}
+
+.custom-card img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.custom-card:hover img {
+    transform: scale(1.1);
+}
+
+.profile-page {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('../assets/stadium.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 100px 0 50px 0;
+}
+
+.manager-card {
+    background: rgba(17, 17, 17, 0.9);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    animation: fadeUp 1s ease-out;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #00e676;
+    transition: 0.3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.club-logo {
+    width: 100px;
+    height: auto;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.2));
+}
+
+.btn-green {
+    background: linear-gradient(to right, #00c853, #00e676);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-green:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 230, 118, 0.3);
+    color: white;
+}
+
+.success-header {
+    background: linear-gradient(to right, #1f8f3a, #28a745);
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stats-section {
+    padding: 80px 0;
+    background: #0d1b2a;
+}
+
+.stats-section h2 {
+    font-size: 45px;
+    color: #00e676;
+    font-weight: 800;
+}
+
+footer {
+    background: #080f1a;
+    color: #888;
+    padding: 30px 0;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
