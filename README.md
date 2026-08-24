@@ -5,15 +5,6 @@ Aplikasi web statis dan dinamis berbasis PHP yang dikembangkan sebagai tugas pra
 Aplikasi ini mendemonstrasikan pemahaman dasar mengenai integrasi HTML, modifikasi tampilan menggunakan CSS dan Bootstrap 5, serta pemrosesan logika *backend* sederhana menggunakan PHP.
 
 ---
-
-## 👥 Tim Pengembang
-
-Proyek ini dikembangkan oleh:
-*   **Wahid Firnas Atsal** (124250066)
-*   **Ayu Andika Malau** (124250054)
-
----
-
 ## ✨ Fitur Utama
 
 *   **Beranda Interaktif:** Halaman utama (*Landing Page*) dilengkapi dengan *Hero Section*, daftar fitur permainan, statistik database, serta penunjuk waktu server dinamis yang disetel ke zona waktu `Asia/Jakarta`[cite: 21].
