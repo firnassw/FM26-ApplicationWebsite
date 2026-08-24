@@ -1,8 +1,16 @@
 # ⚽ FM26 Manager Application
 
-Aplikasi web berbasis PHP yang dikembangkan sebagai tugas praktikum mata kuliah Pemrograman Web Dasar. Proyek ini menyimulasikan sistem pendaftaran manajer klub sepak bola yang mengusung tema **Football Manager 2026 (FM26)**[cite: 18, 21]. 
+Aplikasi web statis dan dinamis berbasis PHP yang dikembangkan sebagai tugas praktikum/projek akhir mata kuliah **Pemrograman Web Dasar (PWD)**. Proyek ini menyimulasikan sistem pendaftaran manajer klub sepak bola yang mengusung tema **Football Manager 2026 (FM26)**[cite: 18, 21]. 
 
 Aplikasi ini mendemonstrasikan pemahaman dasar mengenai integrasi HTML, modifikasi tampilan menggunakan CSS dan Bootstrap 5, serta pemrosesan logika *backend* sederhana menggunakan PHP.
+
+---
+
+## 👥 Tim Pengembang
+
+Proyek ini dikembangkan oleh:
+*   **Wahid Firnas Atsal** (124250066)
+*   **Ayu Andika Malau** (124250054)
 
 ---
 
@@ -37,10 +45,28 @@ Aplikasi ini mendemonstrasikan pemahaman dasar mengenai integrasi HTML, modifika
 
 ```text
 📁 Proyek-FM26/
-├── 📄 index.php      # Halaman beranda utama dan navigasi[cite: 21].
-├── 📄 form.php       # Antarmuka formulir pendaftaran manajer[cite: 18].
-├── 📄 landing.php    # Pemrosesan logika PHP dan hasil pendaftaran[cite: 20].
-├── 📄 profil.php     # Halaman profil pengembang[cite: 17].
+├── 📄 coba.php         # File uji coba/eksperimen PHP dasar
+├── 📄 form.php         # Antarmuka formulir pendaftaran manajer
+├── 📄 index.php        # Halaman beranda utama dan navigasi
+├── 📄 landing.php      # Pemrosesan logika PHP dan hasil pendaftaran
+├── 📄 profil.php       # Halaman profil pengembang
+├── 📄 README.md        # Dokumentasi proyek
 ├── 📁 css/
-│   └── 📄 style.css  # Kustomisasi tata letak dan efek visual[cite: 16].
-└── 📁 assets/        # Folder untuk menyimpan gambar latar, logo klub, dan foto profil.
+│   └── 📄 style.css    # Kustomisasi tata letak dan efek visual
+└── 📁 assets/          # Direktori penyimpanan media dan gambar
+    ├── 📄 Arsenal.png
+    ├── 📄 Atletico.png
+    ├── 📄 Barcelona.webp
+    ├── 📄 FM26 Logo.webp
+    ├── 📄 Inter.png
+    ├── 📄 Juventus.png
+    ├── 📄 liverpool.png
+    ├── 📄 Madrid.webp
+    ├── 📄 Milan.png
+    ├── 📄 mu.png
+    ├── 📄 profile.jpeg
+    ├── 📄 stadium.jpg
+    ├── 📄 tactics.jpg
+    ├── 📄 thankyou.png
+    ├── 📄 trophy.jpg
+    └── 📄 youth.jpg
